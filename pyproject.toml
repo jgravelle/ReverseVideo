@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reversevideo"
+version = "1.0.0"
+description = "Reverse video clips with optional trimming"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "J. Gravelle"}
+]
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+]
+keywords = ["video", "reverse", "ffmpeg", "cli"]
+
+[project.scripts]
+reversevideo = "reversevideo:main"
+
+[project.urls]
+Homepage = "https://github.com/jgravelle/ReverseVideo"
+Repository = "https://github.com/jgravelle/ReverseVideo"
+Issues = "https://github.com/jgravelle/ReverseVideo/issues"
+
+[tool.setuptools]
+py-modules = ["reversevideo"]
